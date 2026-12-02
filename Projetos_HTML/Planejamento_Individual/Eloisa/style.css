@@ -1,0 +1,238 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+display: flex;
+flex-direction: row;
+background: linear-gradient(#7436d8, #7310af);
+color: #ffffff;
+justify-content:center;
+margin: 20vh;
+align-items: left;
+min-height: 100vh;
+padding: 40px 20px;
+
+}
+
+
+.container-painel{
+display: flex;
+gap: 30px;
+width: 100%;
+max-width: 1100px;
+}
+
+.menu-lateral{
+width: 320px;
+background-color: #4b238e;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+align-self: start;
+height: 650px;
+border: 3px solid #270e51;
+}
+
+.menu-lateral h2{
+font-size: 1.2rem;
+color: #ffffff;
+margin-bottom: 30px;
+text-transform: uppercase;
+}
+
+.perfil-usuario{
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+margin-bottom: 40px;
+}
+
+.foto-circulo{
+width: 100px;
+height: 100px;
+background-color: #ffffff;
+border-radius: 50%;
+margin-bottom: 15px;
+}
+
+.perfil-usuario h3{ font-size: 1.4rem; margin-bottom: 5px;}
+.legenda{color: #ffffff; font-size: 0.9rem; margin-bottom: 10px;}
+.mini-bio{color: #ffffff; font-size: 0.9rem; line-height: 1.4;}
+
+.secao-competencias{
+    margin-top: 20px;
+}
+
+.secao-competencias h4{
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+    margin-bottom: 2px solid #f4f6f9;
+    padding-bottom: 5px;
+}
+
+.item-progresso{
+    margin-bottom: 20px;
+}
+
+.labels-progresso{
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.barra-progresso{
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 8px;
+    border: none;
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: rgb(185, 232, 139);
+}
+
+.barra-progresso::-webkit-progress-bar{
+    background-color: rgb(185, 232, 139);
+    border-radius: 4px;
+}
+
+.barra-progresso::-webkit-progress-value{
+    background-color: darkblue;
+    border-radius: 4px;
+}
+
+.barra-progresso::-moz-progress-bar{
+    background-color: darkblue;
+    border-radius: 4px;
+}
+
+.conteudo-principal{
+    display: grid;
+    gap: 35px;
+    align-content: start;
+    min-width: 0;
+}
+
+.conteudo-principal h2{
+    font-size: 2rem;
+}
+
+.card-plano{
+    background-color: #4b238e;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    overflow: hidden;
+    border: 3px solid #260d51;
+}
+
+.card-plano summary{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+.card-plano summary::-webkit-details-marker{
+    display: none;
+}
+
+.card-plano[open] .seta{
+    transform: rotate(180deg);
+}
+
+.conteudo-card{
+    padding: 20px;
+    background-color: #4b238e;
+    border-top: 1px solid #eee;
+}
+
+.item-formulario{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    font-size: 0.95rem;
+    color: rgb(185, 232, 139);
+    cursor: pointer;
+}
+
+.item-formulario input[type="checkbox"]{
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.item-progresso{
+    margin-bottom: 20px;
+    width: 100%;
+    display: block;
+}
+
+.container-principal{
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+
+.Colunas{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    align-items: start;
+    margin-top: 25px;
+}
+
+.grade-metas{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card-meta{
+    background-color: #4b238e;
+    border: 3px solid #260d51;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    padding: 20px;
+}
+
+.card-meta h3{
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.card-meta p{
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.card-meta .prazo{
+    margin-top: 12px;
+    font-weight: 600;
+    color: rgb(185, 232, 139);
+}
+
+.item-formulario input[type="checkbox"]{
+    accent-color: rgb(185, 232, 139);
+}
+
+.item-formulario input[type="checkbox"]:checked + span{
+    text-decoration: line-through;
+    opacity: 0.6;
+}

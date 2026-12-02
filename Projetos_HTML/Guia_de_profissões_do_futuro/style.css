@@ -1,0 +1,338 @@
+/* ===== Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(212, 127, 172);
+  margin: 0;
+  padding: 16px;
+}
+
+/* ===== Títulos e textos ===== */
+h1 {
+  text-align: center;
+  line-height: 1.2;
+  margin: 0;
+  padding: 20px;
+  color: rgb(124, 36, 98);
+  text-shadow: 4px 4px 4px rgb(148, 94, 124);
+}
+
+h2 {
+  text-align: center;
+  line-height: 1.2;
+  margin: 0;
+  color: rgb(124, 36, 98);
+  text-shadow: 4px 4px 4px rgb(148, 94, 124);
+}
+
+h3 {
+  color: rgb(92, 35, 80);
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+p {
+  font-family: Arial, sans-serif;
+  padding: 20px 30px;
+  color: rgb(124, 36, 98);
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+li {
+  font-family: Arial, sans-serif;
+  color: rgb(124, 36, 98);
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+/* ===== Faixas do topo ===== */
+.line {
+  min-height: 15vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(254, 158, 198);
+  border-radius: 20px;
+  border: 2px solid rgb(189, 135, 167);
+}
+
+.line2 {
+  min-height: 7vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background-color: rgb(253, 209, 228);
+  border-radius: 20px;
+}
+
+/* ===== Menu ===== */
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  padding: 18px;
+  margin: 16px 0;
+  background-color: rgb(255, 255, 255);
+  border-radius: 20px;
+}
+
+.menu a {
+  display: inline-block;
+  color: rgb(124, 36, 98);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ===== Texto + vídeo lado a lado ===== */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 16px;
+}
+
+#Oi {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.line3 {
+  flex: 2;
+  min-width: 0;
+  background-color: rgb(255, 239, 248);
+  border-radius: 20px 0 0 20px;
+  border: 2px solid rgb(189, 135, 167);
+  padding: 10px 0;
+}
+
+.line3 h3 {
+  text-align: left;
+  padding: 10px 30px 0;
+  margin: 0;
+}
+
+.line4 {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(254, 196, 223);
+  border-radius: 0 20px 20px 0;
+  border: 2px solid rgb(189, 135, 167);
+  padding: 15px;
+}
+
+.caixa-video {
+  width: 100%;
+}
+
+.caixa-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin: 0 auto;
+  border: none;
+  border-radius: 12px;
+}
+
+/* ===== Linhas de seção (centralizadas) ===== */
+.line5 {
+  width: 100%;
+  margin-top: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 16px;
+  background-color: rgb(255, 239, 248);
+  border-radius: 20px;
+  border: 2px solid rgb(189, 135, 167);
+}
+
+.line5 > h2 {
+  width: 100%;
+}
+
+.secao {
+  flex: 1 1 100%;
+  background-color: rgb(255, 209, 236);
+  padding: 25px;
+  border-radius: 15px;
+  color: rgb(124, 36, 98);
+}
+
+.secao h2 {
+  color: rgb(189, 107, 171);
+  margin-bottom: 15px;
+}
+
+.secao h3 {
+  color: rgb(124, 36, 98);
+  margin-top: 20px;
+}
+
+.secao p {
+  padding: 0 0 10px;
+}
+
+.secao ul {
+  max-width: 800px;
+  margin: 10px auto;
+  padding-left: 30px;
+}
+
+.secao li {
+  margin: 10px 0;
+}
+
+/* ===== Cards ===== */
+.litlesquare {
+  flex: 1 1 240px;
+  max-width: 340px;
+  border: 2px solid rgb(92, 35, 80);
+  border-radius: 20px;
+  background-color: rgb(223, 182, 216);
+  padding: 20px;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.litlesquare ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.litlesquare li {
+  font-size: 1.1rem;
+  margin: 6px 0;
+}
+
+.litlesquare p {
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+/* ===== Imagens ===== */
+.galeria {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+img {
+  height: 30vh;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+/* ===== Tabela de salários ===== */
+.tabela-wrap {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 2px solid rgb(177, 31, 157);
+  border-radius: 20px;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid rgb(196, 105, 180);
+}
+
+th {
+  background-color: rgb(196, 105, 180);
+  color: rgb(124, 36, 98);
+  font-weight: bold;
+}
+
+td {
+  color: rgb(42, 2, 39);
+}
+
+tbody tr:nth-child(odd) {
+  background-color: rgb(255, 209, 236);
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgb(255, 224, 242);
+}
+
+.corale {
+  color: rgb(77, 18, 66);
+}
+
+.nota {
+  text-align: center;
+  font-size: 1rem;
+  padding: 10px 0 0;
+}
+
+/* ===== Rodapé ===== */
+footer {
+  margin-top: 16px;
+  padding: 18px;
+  text-align: center;
+  background-color: rgb(253, 209, 228);
+  border-radius: 20px;
+  color: rgb(124, 36, 98);
+  font-weight: bold;
+}
+
+/* ===== Celular / telas pequenas ===== */
+@media (max-width: 800px) {
+  #Oi {
+    flex-direction: column;
+  }
+
+  .line3 {
+    border-radius: 20px 20px 0 0;
+  }
+
+  .line4 {
+    border-radius: 0 0 20px 20px;
+  }
+
+  p,
+  li {
+    font-size: 1.1rem;
+  }
+
+  .litlesquare {
+    max-width: 100%;
+  }
+}
