@@ -1,159 +1,200 @@
-body{
- background-color: #adcce8;
+body {
+    background-color: #adcce8;
 }
-#title1{
+
+#title1 {
     display: flex;
     justify-content: center;
     align-items: center;
+    position: relative;
     color: #ffffff;
     text-shadow: 5px 5px 5px black;
 }
-#box123{
+
+#title1:hover {
+    letter-spacing: 2px;
+}
+
+#title1::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background-color: #018A93;
+    border-radius: 3px;
+}
+
+#title1:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+#box123 {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
     height: 800px;
 }
-.reta{
+
+#perfil {
+    text-align: center;
+    color: #0b4f55;
+    margin: -6px auto 0;
+    max-width: 900px;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+#perfil p {
+    margin: 2px 0;
+}
+
+.reta {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color:#fafafa;
+    background-color: #fafafa;
     width: 100%;
     height: 30px;
     border: 4px solid #018A93;
     border-radius: 30px;
     box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.3);
-   
 }
 
-.txt {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 200px;
-    height: 100px;
-    position: absolute; 
-    color: #07494e; 
-    text-align: center;
-    font-size: clamp(0.8rem, 5vw, 1.5rem); 
-    white-space: normal;
-    overflow-wrap: break-word;  
-    word-break: break-word;    
-    overflow: hidden;   
-
-}
-.IMGDown{
-    transform: translate(50%, -75%); 
-}
-.Upper{
-    transform: translate(0, 0%); 
-}
-.IMGUpper{
-    transform: translate(-10%, -200%); 
-}
-.textPOS{
-    transform: translate(70%, -255%); 
-
-}
-.textPOS2{
-    transform: translate(0, -500%);
-}
-
-.HideAnd_Appear{
-    display: none;
-    position: absolute;
-    z-index: 10;
-}
-
-
-button:focus + .HideAnd_Appear {
-    display: block;
-}
-
-
-
-button{
-    border-radius: 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 150px;
-    height: 5px;
-    width: 10px;
-    background-color: #E7E7DD;
-    padding: 10px;
-    box-shadow: 5px 5px 5px rgb(25, 119, 156);
-}
-
-.reta > div { position: relative; }
-.HideAnd_Appear {
-    width: 340px;
-    left: 50%;
-    transform: translateX(-16.5%);
-}
-.HideAnd_Appear img { display: block; width: 100%; height: auto; transform: none; }
-.HideAnd_Appear:has(.IMGUpper) { bottom: calc(50% + 24px); }
-.HideAnd_Appear:has(.IMGDown)  { top: calc(50% + 24px); }
-.txt {
-    position: absolute;
-    left: 17.5%;
-    width: 65%;
-    height: 50%;
-    padding: 0;
-    flex-direction: column;
-    overflow: visible;
-    transform: none;
-}
-.HideAnd_Appear:has(.IMGUpper) .txt { top: 18%; }
-.HideAnd_Appear:has(.IMGDown)  .txt { top: 35%; }
-.txt h3 {
-    margin: 0 0 4px;
-    font-size: 19px;
-    line-height: 1.1;
-    font-weight: 700;
-}
-.txt p {
-    margin: 0;
-    font-size: 15.5px;
-    line-height: 1.25;
+.reta > div {
+    position: relative;
+    flex: 1;
+    min-width: 0;
 }
 
 button {
-    transition: transform 0.3s ease, background-color 0.3s ease;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 150px auto;
+    height: 5px;
+    width: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #E7E7DD;
+    box-shadow: 5px 5px 5px rgb(25, 119, 156);
     cursor: pointer;
 }
+
+button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+    background-color: #018A93;
+    opacity: 0;
+}
+
 button:hover {
     transform: scale(1.5);
     background-color: #018A93;
 }
+
+button:hover::after {
+    opacity: 0.2;
+}
+
 .HideAnd_Appear {
-    transition: transform 0.3s ease;
+    --x: -16.5%;
+    position: absolute;
+    z-index: 10;
+    left: 50%;
+    width: 460px;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateX(var(--x));
 }
+
+button:hover + .HideAnd_Appear,
 .HideAnd_Appear:hover {
-    transform: translateX(-16.5%) scale(1.05);
-}
-#title1 {
-    transition: letter-spacing 0.4s ease;
-}
-#title1:hover {
-    letter-spacing: 2px;
+    visibility: visible;
+    pointer-events: auto;
 }
 
+.HideAnd_Appear:hover {
+    transform: translateX(var(--x)) scale(1.05);
+}
 
-#perfil { text-align: center; color: #0b4f55; margin: -6px auto 0; max-width: 900px; font-size: 17px; line-height: 1.4; }
-#perfil p { margin: 2px 0; }
-.reta > div { flex: 1; min-width: 0; }
-button { margin: 150px auto; }
-.HideAnd_Appear { width: 460px; }
-.HideAnd_Appear:has(.IMGUpper) .txt { top: 14%; }
-.HideAnd_Appear:has(.IMGDown) .txt { top: 28%; }
-.txt { height: 58%; }
-.txt h3 { font-size: 18px; margin: 0; }
-.txt .marco { font-size: 12px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; opacity: .75; margin: 1px 0 4px; }
-.txt p { font-size: 14px; }
-.txt p.skills { font-size: 12.5px; margin-top: 5px; line-height: 1.3; }
-.reta > div:nth-child(5) .HideAnd_Appear { transform: translateX(-83.5%); }
-.reta > div:nth-child(5) .HideAnd_Appear:hover { transform: translateX(-83.5%) scale(1.05); }
-.reta > div:nth-child(5) .HideAnd_Appear img { transform: scaleX(-1); }
+.HideAnd_Appear:has(.IMGUpper) {
+    bottom: calc(50% + 16px);
+}
+
+.HideAnd_Appear:has(.IMGDown) {
+    top: calc(50% + 16px);
+}
+
+.HideAnd_Appear img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.reta > div:nth-child(5) .HideAnd_Appear {
+    --x: -83.5%;
+}
+
+.reta > div:nth-child(5) .HideAnd_Appear img {
+    transform: scaleX(-1);
+}
+
+.txt {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 17.5%;
+    width: 65%;
+    height: 58%;
+    padding: 0;
+    color: #07494e;
+    text-align: center;
+    overflow: visible;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.HideAnd_Appear:has(.IMGUpper) .txt {
+    top: 14%;
+}
+
+.HideAnd_Appear:has(.IMGDown) .txt {
+    top: 28%;
+}
+
+.txt h3 {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+.txt .marco {
+    margin: 1px 0 4px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    opacity: 0.75;
+}
+
+.txt p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.25;
+}
+
+.txt p.skills {
+    margin-top: 5px;
+    font-size: 12.5px;
+    line-height: 1.3;
+}
