@@ -1,4 +1,4 @@
-/* ===== Base ===== */
+
 * {
   box-sizing: border-box;
 }
@@ -14,7 +14,7 @@ body {
   padding: 16px;
 }
 
-/* ===== Títulos e textos ===== */
+
 h1 {
   text-align: center;
   line-height: 1.2;
@@ -55,7 +55,7 @@ li {
   line-height: 1.5;
 }
 
-/* ===== Faixas do topo ===== */
+
 .line {
   min-height: 15vh;
   width: 100%;
@@ -78,7 +78,7 @@ li {
   border-radius: 20px;
 }
 
-/* ===== Menu ===== */
+
 .menu {
   display: flex;
   justify-content: center;
@@ -98,7 +98,7 @@ li {
   font-weight: bold;
 }
 
-/* ===== Texto + vídeo lado a lado ===== */
+
 .container {
   display: flex;
   flex-direction: column;
@@ -153,7 +153,6 @@ li {
   border-radius: 12px;
 }
 
-/* ===== Linhas de seção (centralizadas) ===== */
 .line5 {
   width: 100%;
   margin-top: 16px;
@@ -205,7 +204,7 @@ li {
   margin: 10px 0;
 }
 
-/* ===== Cards ===== */
+
 .litlesquare {
   flex: 1 1 240px;
   max-width: 340px;
@@ -232,7 +231,7 @@ li {
   font-size: 1.1rem;
 }
 
-/* ===== Imagens ===== */
+
 .galeria {
   width: 100%;
   display: flex;
@@ -250,7 +249,6 @@ img {
   border-radius: 20px;
 }
 
-/* ===== Tabela de salários ===== */
 .tabela-wrap {
   width: 100%;
   max-width: 700px;
@@ -302,7 +300,7 @@ tbody tr:nth-child(even) {
   padding: 10px 0 0;
 }
 
-/* ===== Rodapé ===== */
+
 footer {
   margin-top: 16px;
   padding: 18px;
@@ -313,26 +311,4 @@ footer {
   font-weight: bold;
 }
 
-/* ===== Celular / telas pequenas ===== */
-@media (max-width: 800px) {
-  #Oi {
-    flex-direction: column;
-  }
-
-  .line3 {
-    border-radius: 20px 20px 0 0;
-  }
-
-  .line4 {
-    border-radius: 0 0 20px 20px;
-  }
-
-  p,
-  li {
-    font-size: 1.1rem;
-  }
-
-  .litlesquare {
-    max-width: 100%;
-  }
 }
